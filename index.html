@@ -10,6 +10,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./assets/highlight/styles.css" media="all" />
     <link rel="stylesheet" href="./assets/styles.css" media="all" />
+    <link rel="stylesheet" href="./src/dimu.css" />
     <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon" />
   </head>
   <body>
@@ -378,10 +379,17 @@ modal.close();</code></pre>
       </footer>
     </div>
     <!-- /CONTAINER -->
+    <template id="modal-1"><h1>Template Modal 1</h1></template>
 
     <script src="./assets/highlight/highlight.js"></script>
+    <script src="./src/dimu.js"></script>
     <script>
       hljs.initHighlightingOnLoad();
+
+      const modal1 = new Dimu({
+        tempalteId: "modal1",
+        content: "<h1>Dimu</h1>",
+      });
     </script>
   </body>
 </html>
