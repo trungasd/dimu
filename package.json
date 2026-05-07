@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "minify": "terser dimu.js -o dimu.min.js && csso dimu.css -o dimu.min.css"
+    "minify": "terser src/dimu.js -o dimu.min.js && csso src/dimu.css -o dimu.min.css"
   },
   "dependencies": {
     "csso-cli": "^4.0.2",
